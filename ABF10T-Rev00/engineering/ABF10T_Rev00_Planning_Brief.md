@@ -1,6 +1,8 @@
 # ABF-10T | Paket perencanaan Rev00
 11 Desember 2026 • Untuk koordinasi dan simulasi • Basis estimasi dalam rupiah
 
+> **Revisi aktif untuk drafting: Rev01.1.** Gunakan [Design Freeze](../../ABF10T-Rev01/engineering/ABF10T_Rev01_Design_Freeze.md) dan [Addendum beserta prompt GA-001](../../ABF10T-Rev01/drawings/ABF10T_Drawing_Standard_Addendum.md). Register 13 gambar di bawah tetap menjadi acuan.
+
 ## Tanggung jawab
 Planning engineer menerbitkan basis desain, spesifikasi, kuantitas, estimasi, register dan perubahan. Drafter membuat seluruh gambar di Google AI Studio, melaporkan konflik dengan ID gambar dan tag, lalu mengirim lembar untuk review. Status awal tiap lembar DRAFT.
 
@@ -36,7 +38,7 @@ Gambar refrigerasi memuat ID sirkuit, arah aliran, tag valve, titik ukur dan nom
 |QA-001|Lokasi probe, mapping udara dan test point FAT/SAT|ME-002 / AU-001|
 
 ## Instruksi awal Google AI Studio
-“Kerjakan ABF10T-GA-001-S01 R00 saja. Gunakan basis dimensi bersih Rev00. Gambar dua ruang bersebelahan dan beri dimensi ketebalan partisi. Nomori troli T01–T20 dalam dua zona, tunjukkan lintasan keluar masuk, pintu serta plenum. Bedakan dimensi basis dan usulan. Jika susunan bertabrakan, catat clash, ukuran dan lokasi. Keluarkan SVG vektor A3, daftar asumsi dan tabel tag. Pertahankan semua ID untuk lembar berikutnya.”
+Gunakan [instruksi GA-001 Rev01.1 di akhir Addendum](../../ABF10T-Rev01/drawings/ABF10T_Drawing_Standard_Addendum.md).
 
 ## Review dan biaya
 Cek rantai dimensi, clearance bongkar fan, manuver troli, akses emergency release, kesesuaian tag antardisiplin, qty terhadap BOM serta hasil cetak A3. Drafter mencatat perubahan QTO; planning engineer menilai dampak biaya dan menerbitkan revisi.
