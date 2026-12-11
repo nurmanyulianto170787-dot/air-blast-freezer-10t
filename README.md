@@ -1,5 +1,9 @@
 # Air Blast Freezer 10T
 
+## Master engineering drafting standard
+
+[SOP-ENG-DRF-001 — Master Industrial Engineering Drafting Standard Rev.00](00-Engineering-Standards/SOP-ENG-DRF-001_Master_Drafting_Standard_Rev00.md) — standar induk lintas proyek untuk shop drawing 2D, BIM 3D, electrical/PLC, document control dan QA/QC. Status **FOR REVIEW**; berlaku setelah pengesahan. Untuk ABF, gunakan bersama Annex B, Design Freeze Rev01.1 dan execution brief/addendum proyek. Baseline engineering dan status review yang sudah ada tidak berubah; konflik ditangani melalui RFI/change control. Seluruh keluaran case study wajib bertanda `SIMULATION ONLY — NOT FOR CONSTRUCTION`.
+
 ## Paket drafting aktif • Rev01.1
 
 Simulasi ABF untuk 10.000 kg ikan utuh per batch. Mulai dari **ABF10T-GA-001-S01**, A2 landscape 594 × 420 mm, skala 1:50.
