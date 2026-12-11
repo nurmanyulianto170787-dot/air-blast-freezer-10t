@@ -1,0 +1,6 @@
+# ELQA-01 • Verifikasi koreksi tampilan • 11 Desember 2026
+Tindak lanjut [review toleransi](ABF10T_ELQA01_Flux_Tolerance_Recheck.md). Pada preview ME-002, opsi +6 lokal, kartu dan matriks keduanya menandai dua bidang gagal saat faktor 0,93 aktif. Tepi baffle pada +1 m: 145 lux, Lorong Timur FFL: 142 lux, koridor tengah FFL: 149 lux. Setelah kembali ke nominal, kartu menyatakan dua bidang lulus, konfigurasi tetap DRAFT. Koreksi tampilan ditutup.
+
+Aturan yang tertulis menggunakan ambang minimum 150,0 lux sebelum pembulatan. Ketiga contoh di atas juga gagal setelah dibulatkan, sehingga belum membedakan implementasi kedua metode. Regresi pembeda: masukkan nilai nominal mentah 161 lux; 161 × 0,93 = 149,73 lux, tampil 150 bila dibulatkan, keputusan wajib GAGAL. Kontrol positif 162 × 0,93 = 150,66 lux harus LOLOS. Ini kriteria uji, bukan hasil eksekusi fixture.
+
+ELQA-01 tetap terbuka untuk kinerja di bawah toleransi dan pemilihan luminer LT-09…14 dengan rating suhu serta cold-start sesuai kondisi pemasangan. Uji ulang IES/LDT pada dua bidang dengan toleransi tipe terpilih sebelum rilis. RAB yang terlihat pada baris usulan Rp4.035.039.500 sebelum pajak.
