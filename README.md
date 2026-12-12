@@ -2,7 +2,7 @@
 
 ## Latest development checkpoint — Rev02 / G2.1 (12 December 2026)
 
-**CP3 ACTIVE · NCR-002/003 OPEN · G3 HOLD.** Start with the [continuation checkpoint](ABF10T-Rev02/engineering/ABF10T_G2.1_Continuation_Checkpoint.md), [Master Implementation Brief Rev02](ABF10T-Rev02/engineering/ABF10T_Implementation_Brief_Rev02.md) and [G2.1 Corrective Brief Rev00](ABF10T-Rev02/engineering/ABF10T_G2.1_Independent_Audit_Corrective_Brief_Rev00.md). Preserve Rev01.1 SIM-FROZEN. This checkpoint documents the latest owner export ZIP (3); application source must be imported separately before implementation. Do not regenerate from scratch. The older drafting instructions below are retained as historical engineering context.
+**CP3 ACTIVE · NCR-002/003 OPEN · G3 HOLD.** Start with the [continuation checkpoint](ABF10T-Rev02/engineering/ABF10T_G2.1_Continuation_Checkpoint.md), [Master Implementation Brief Rev02](ABF10T-Rev02/engineering/ABF10T_Implementation_Brief_Rev02.md) and [G2.1 Corrective Brief Rev00](ABF10T-Rev02/engineering/ABF10T_G2.1_Independent_Audit_Corrective_Brief_Rev00.md). Preserve Rev01.1 SIM-FROZEN. This checkpoint documents the latest owner export ZIP (3). If `package.json` and `src/` are absent, import the source overlay at repository root before implementation. If they are present, resume the existing application in place. Do not regenerate from scratch. The older drafting instructions below are retained as historical engineering context.
 
 ## Master engineering drafting standard
 
